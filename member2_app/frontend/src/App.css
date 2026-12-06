@@ -258,3 +258,49 @@ th {
     grid-template-columns: 1fr;
   }
 }
+
+/* Day 3 - Dashboard section improvements */
+
+.recommendation-details {
+  margin: 18px 0;
+  padding: 12px;
+  background: #f4f6fa;
+  border-radius: 8px;
+}
+
+.recommendation-details p {
+  margin: 8px 0;
+  color: #334155;
+  font-size: 14px;
+}
+
+.recommendation-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.recommendation-card h3 {
+  color: #1e293b;
+  margin-bottom: 5px;
+}
+
+.recommendation-card p {
+  line-height: 1.6;
+}
+
+.placeholder-message {
+  margin-top: 20px;
+  padding: 12px;
+  background: #eff6ff;
+  border-radius: 8px;
+  color: #1d4ed8;
+  font-size: 14px;
+}
+
+.content-card > p {
+  margin-top: 10px;
+  margin-bottom: 15px;
+  color: #64748b;
+}
